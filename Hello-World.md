@@ -1,4 +1,4 @@
-The entry point of the Hello World application uses the graphics configuration `GfxConfigurator` utility class to create the application configuration structure. This structure along with an instance of an `ApplicationListener` is passed to the constructor of the Java2dApplication. This will engage the application and is in most cases the thing to be done within the main routine.
+The entry point of the Hello World application uses the graphics configuration `GfxConfigurator` utility class to create the application configuration structure. This structure along with an instance of an `ApplicationListener` is passed to the constructor of the Java2dApplication. This will engage the application. In most cases this is the only thing to be done within the main routine.
 
 ```Java
 public class Lauchner {
